@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Transition</title>
+        <style type="text/css">
+            .div1{
+                width: 290px;
+                height:90px;
+                background-color: blue;
+                color: #fff;
+                font-size: 20px;
+
+                text-align: center;
+                line-height: 90px;
+
+                transition-property:background-color;
+                transition-duration: 2s;
+              }
+
+              .div1:hover{
+                  background-color: green;
+              }
+
+              .div2{
+                width: 290px;
+                height:90px;
+                background-color: blue;
+                color: #fff;
+                font-size: 20px;
+
+                text-align: center;
+                line-height: 90px;
+
+                /* transition-property: width;
+                transition-property: width,color;
+                transition-property: width,color,background; 
+                transition-duration:1s; */
+
+                /* transition:width 1s;
+                transition:width 1s,background 2s;
+                transition:width 1s,background 2s,color 2s; */
+
+                transition: all 1s;
+
+
+              }
+
+              .div2:hover{
+                  width: 500px;
+                  color: black;
+                  background-color: green;
+              }
+        </style>
+    </head>
+    <body>
+        <div class="div1">Css Transiton Div 1</div>
+        <hr/>
+
+        <div class="div2">Css Transiton Div 2</div>
+      
+    </body>
+</html>

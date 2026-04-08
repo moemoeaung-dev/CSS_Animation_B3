@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Transition Timing Function</title>
+        <style type="text/css">
+            .container{
+                width: 1000px;
+                background-color: grey;
+            }
+
+            .container .move{
+                width:150px ;
+                height: 50px;
+                background-color: red;
+                color: #fff;
+                font-size: 20px;
+
+                text-align: center;
+                line-height: 50px;
+
+                margin-bottom: 10px;
+
+                transition: transform;
+                transition-duration: 3s;
+
+            }
+
+            .container .move:hover{
+                transform: translate(850px);
+            }
+
+            #ease-in{
+                transition-timing-function: ease-in;
+            }
+
+            #ease-out{
+                transition-timing-function: ease-out;
+            }
+
+            #ease-in-out{
+                transition-timing-function: ease-in-out;
+            }
+
+            #linear{
+                transition-timing-function: linear;
+            }
+
+            #cubic-bezier{
+                transition-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div id="ease" class="move">Ease</div>
+        </div>
+
+        <div class="container">
+            <div id="ease-in" class="move">Ease-In</div>
+        </div>
+
+        <div class="container">
+            <div id="ease-out" class="move">Ease-Out</div>
+        </div>
+
+        <div class="container">
+            <div id="ease-in-out" class="move">Ease-In-Out</div>
+        </div>
+
+        <div class="container">
+            <div id="linear" class="move">linear</div>
+        </div>
+
+        <div class="container">
+            <div id="cubic-bezier" class="move">cubic-bezier</div>
+        </div>
+    </body>
+</html>
+
+<!-- ease:slow .....faster....slow
+ease-in:slow start
+ease-out:slow end
+ease-in-out:start slow end slow
+linear:same rate
+cubic-bezier:have four parameters(p0,p1,p2,p3) p0=initial state, p3=final, state value must be 0 to 1 -->
